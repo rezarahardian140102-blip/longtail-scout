@@ -1,0 +1,12 @@
+{
+  "points": 90,
+  "lookback_days": 7,
+  "fee_bps_per_switch": 25.0,
+  "switches": 14,
+  "strategy_return_pct": -19.59,
+  "buy_hold_return_pct": -46.06,
+  "max_drawdown_pct": -29.01,
+  "note": "Paper only; past momentum does not predict future returns.",
+  "coin_id": "solana",
+  "source": "https://api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=90 @ 2026-12-11T13:35:42Z"
+}
