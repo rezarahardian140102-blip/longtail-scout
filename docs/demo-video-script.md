@@ -37,7 +37,7 @@ briefing), setup in one command, zero dependencies, Analyst key plugs in
 via env var. "Built for Long Tail. Data by CoinGecko, truth by Solana."
 
 ## Recording checklist
-- [ ] Fresh live run captured in `examples/` as backup
+- [x] Fresh live run captured in `examples/` as backup (11 Dec 2026 13:36 UTC)
 - [ ] No API key visible anywhere on screen or in terminal history
 - [ ] Upload YouTube/Loom/X, viewable by anyone with the link
-- [ ] 2–4 screenshots saved to `docs/` for the README
+- [x] 3 screenshots saved to `docs/` for the README (briefing, token memo, backtest)

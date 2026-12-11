@@ -11,9 +11,14 @@ are paper-only, with an honest fee-aware backtest.
 Built for the Superteam Earn × CoinGecko **Long Tail: AI Agents** hackathon
 track (build window 1–15 Dec 2026). New project, built during the hackathon.
 
-> Screenshot placeholders (add 2–4 before submitting):
-> `docs/screenshot-briefing.png` · `docs/screenshot-token-memo.png` ·
-> `docs/screenshot-watch.png`
+![Live briefing — ranked Solana-ecosystem watchlist with scores, verdicts and anomalies](docs/screenshot-briefing.png)
+
+![Single-token due-diligence memo for Jupiter (JUP): turnover, momentum, mint/freeze authority](docs/screenshot-token-memo.png)
+
+![Paper backtest on Solana: momentum rule vs buy-and-hold, fees and max drawdown shown](docs/screenshot-backtest.png)
+
+*Screenshots rendered from the captured real output in `examples/`
+(`docs/make_screenshots.py`); market data: Powered by CoinGecko API.*
 
 ## The problem
 
