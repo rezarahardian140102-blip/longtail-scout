@@ -58,8 +58,12 @@ CoinGecko is the core data layer; remove it and there is no product.
 Works keyless on the public API (rate-limited, with 429 backoff). Set
 `COINGECKO_API_KEY` to switch to `pro-api.coingecko.com` with the
 `x-cg-pro-api-key` header — that's how the complimentary hackathon Analyst
-plan plugs in. Data is attributed in every output ("Powered by CoinGecko
-API" + per-figure source URLs with fetch timestamps).
+plan plugs in. **Verified live on 14 Dec 2026** with the Analyst key:
+`/api/v3/ping`, the Solana-ecosystem markets call, and the Analyst-gated
+`/onchain/networks/solana/tokens/{mint}/pools` endpoint all returned
+HTTP 200 (capture summary in `examples/analyst-verification.md`). Data is
+attributed in every output ("Powered by CoinGecko API" + per-figure
+source URLs with fetch timestamps).
 
 ## How Solana is used
 
